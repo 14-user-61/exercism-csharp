@@ -1,7 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-
 public class GradeSchool
 {
     private Dictionary<string, int> roster = new Dictionary<string, int>();
