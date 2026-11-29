@@ -1,6 +1,3 @@
-using System;
-using System.Collections.Generic;
-
 public class Robot
 {
     private static Random random = new Random();
